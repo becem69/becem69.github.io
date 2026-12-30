@@ -9,7 +9,7 @@ layout: default
       <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span>// {{ site.location }} - SYSTEM ONLINE</p>
       <h1 class="hero-title" data-glitch="BACEM EL MANAI">BACEM EL MANAI</h1>
       <p class="hero-role">
-        <span class="type-target">Cybersecurity Developer</span>
+        <span class="type-target">Cybersecurity Enthusiast</span>
       </p>
       <p class="hero-desc">
         I got into this field by breaking things apart to understand how they work, and stayed for the puzzle-solving.
@@ -23,7 +23,7 @@ layout: default
       <div class="hero-stats">
         <div class="stat"><span class="stat-num" data-count="15" data-suffix="+">15+</span><span class="stat-label">shipped projects</span></div>
         <div class="stat"><span class="stat-num" data-count="15" data-suffix="+">15+</span><span class="stat-label">pentests run</span></div>
-        <div class="stat"><span class="stat-num" data-count="8">8</span><span class="stat-label">malware challenges cleared</span></div>
+        <div class="stat"><span class="stat-num" data-count="8">20+</span><span class="stat-label">malware analysis challenges cleared</span></div>
         <div class="stat"><span class="stat-num" data-count="2024">2024</span><span class="stat-label">CTF player since</span></div>
       </div>
     </div>
