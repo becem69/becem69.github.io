@@ -4,6 +4,7 @@ layout: default
 
 <section class="hero">
   <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-horizon" aria-hidden="true"></div>
   <div class="container hero-inner">
     <div class="hero-copy">
       <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span>// {{ site.location }} - SYSTEM ONLINE</p>
@@ -23,26 +24,36 @@ layout: default
       <div class="hero-stats">
         <div class="stat"><span class="stat-num" data-count="15" data-suffix="+">15+</span><span class="stat-label">shipped projects</span></div>
         <div class="stat"><span class="stat-num" data-count="15" data-suffix="+">15+</span><span class="stat-label">pentests run</span></div>
-        <div class="stat"><span class="stat-num" data-count="8">20+</span><span class="stat-label">malware analysis challenges cleared</span></div>
+        <div class="stat"><span class="stat-num" data-count="20" data-suffix="+">20+</span><span class="stat-label">malware analysis challenges cleared</span></div>
         <div class="stat"><span class="stat-num" data-count="2024">2024</span><span class="stat-label">CTF player since</span></div>
       </div>
     </div>
 
     <div class="hero-portrait" aria-hidden="false">
-      <div class="portrait-stage">
+      <div class="portrait-stage" id="portrait-stage">
         <div class="orbit-scene" aria-hidden="true">
           <div class="orbit-ring orbit-outer"></div>
           <div class="orbit-ring orbit-mid"></div>
+          <div class="orbit-ticks"></div>
+          <svg class="orbit-hex" viewBox="0 0 200 200" aria-hidden="true">
+            <polygon points="100,6 181,53 181,147 100,194 19,147 19,53"></polygon>
+          </svg>
           <div class="orbit-arc"></div>
+          <div class="orbit-satellite"></div>
+          <div class="orbit-satellite satellite-alt"></div>
           <div class="orbit-cross orbit-cross-a"></div>
           <div class="orbit-cross orbit-cross-b"></div>
         </div>
         <div class="portrait-glow" aria-hidden="true"></div>
-        <div class="portrait-frame">
-          <span class="frame-corner fc-tl" aria-hidden="true"></span>
-          <span class="frame-corner fc-br" aria-hidden="true"></span>
-          <img src="{{ '/assets/debb.jpg' | relative_url }}" alt="Bacem El Manai" class="portrait-img" width="252" height="251">
-          <span class="portrait-scan" aria-hidden="true"></span>
+        <div class="portrait-frame-wrap">
+          <div class="portrait-frame">
+            <span class="frame-corner fc-tl" aria-hidden="true"></span>
+            <span class="frame-corner fc-br" aria-hidden="true"></span>
+            <img src="{{ '/assets/debb.jpg' | relative_url }}" alt="Bacem El Manai" class="portrait-img" width="252" height="251">
+            <span class="portrait-scan" aria-hidden="true"></span>
+            <span class="portrait-glare" aria-hidden="true"></span>
+          </div>
+          <div class="portrait-projector" aria-hidden="true"></div>
         </div>
       </div>
     </div>
@@ -71,6 +82,8 @@ layout: default
           </div>
           <span class="card-arrow">&rarr;</span>
         </div>
+        <span class="card-frame" aria-hidden="true"></span>
+        <span class="card-scan" aria-hidden="true"></span>
       </a>
       {% endfor %}
     </div>
