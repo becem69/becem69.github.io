@@ -2,7 +2,6 @@
 title: "cook.bin"
 tagline: "ELF binary reverse engineering challenge"
 year: "2026"
-category: "reverse"
 stack: [Ghidra, objdump, python, c++, XOR]
 repo: "https://github.com/becem69/Ramadhan-CTF-cook-task-writeup"
 featured: false

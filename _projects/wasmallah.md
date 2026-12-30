@@ -2,7 +2,6 @@
 title: "WASMALLAH / WARMUP V2"
 tagline: "Native verifier plus WASM capsule with a custom VM and 24-round hash"
 year: "2026"
-category: "reverse"
 stack: [Ghidra, Python, WebAssembly, xorshift, Feistel]
 repo: "https://github.com/becem69/WASMALLAH-writeup"
 featured: true

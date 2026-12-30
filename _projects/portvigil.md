@@ -2,7 +2,6 @@
 title: "PORTVIGIL"
 tagline: "Advanced multi-threaded port scanner"
 year: "2025"
-category: "engineering"
 stack: [Python, ThreadPoolExecutor, argparse]
 repo: "https://github.com/becem69/PORTVIGIL"
 featured: true

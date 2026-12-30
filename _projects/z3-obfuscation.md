@@ -2,7 +2,6 @@
 title: "Z3 Obfuscation"
 tagline: "Reading through a deliberately noisy Z3 constraint checker"
 year: "2026"
-category: "reverse"
 stack: [Python, Z3, "XOR", Base64]
 repo: "https://github.com/becem69/Z3-obfuscation-writeup"
 featured: false

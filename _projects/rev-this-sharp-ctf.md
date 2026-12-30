@@ -2,7 +2,6 @@
 title: "rev_this_#.bin"
 tagline: ".NET self-contained binary reverse engineering"
 year: "2026"
-category: "reverse"
 stack: [".NET 6", "C#", Python, "SHA-256", XOR]
 repo: "https://github.com/becem69/Ramadhan-CTF-rev-this-sharp-challenge-writeup"
 featured: false
