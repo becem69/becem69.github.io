@@ -106,13 +106,18 @@ layout: default
           <h3>Secure Software Developer <span class="tl-org">@ Zimys</span></h3>
           <p>Security-first architecture and threat modeling, MFA/RBAC systems, security code reviews, and pen testing before every production deployment.</p>
         </div>
+        <div class="tl-content">
+          <span class="tl-date">Dec 2026 - Present</span>
+          <h3>Malware analysis Intern <span class="tl-org">@ Keystone GROUP</span></h3>
+          <p>Engineered an AI-enhanced malware analysis tool and developed custom malware samples exhibiting distinct behavioral patterns for testing and evaluation.</p>
+        </div>
       </div>
       <div class="tl-item" data-reveal>
         <div class="tl-marker"></div>
         <div class="tl-content">
           <span class="tl-date">Oct 2025 - Present</span>
-          <h3>Web Developer <span class="tl-org">@ Engineers Spark</span></h3>
-          <p>3+ production apps serving 500+ monthly active users. Flask/Python backends processing 10,000+ requests daily at 99.8% uptime. Cut vulnerabilities by 75% through security patches.</p>
+          <h3>Tech Team <span class="tl-org">@ Engineers Spark</span></h3>
+          <p>3+ Teaching about cybersecurity and reverse-engineering</p>
         </div>
       </div>
       <div class="tl-item" data-reveal>
