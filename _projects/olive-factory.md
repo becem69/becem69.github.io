@@ -2,6 +2,7 @@
 title: "Olive Factory Inventory System"
 tagline: "Sold, production inventory platform for an olive oil facility"
 year: "2026"
+category: "engineering"
 stack: [Python, Flask, MySQL, AdminLTE]
 repo: "https://github.com/becem69/olive-factory-application"
 featured: false

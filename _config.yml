@@ -6,6 +6,18 @@ github_username_2: BacemElManai
 linkedin_username: bacem-el-manai929623343
 location: "Ben Arous, Tunisia"
 
+certifications:
+  - "Intro to AI and Gen AI for Nomu AI, Ghurair TechUp Explorer (Udacity) May 2026"
+  - "Python Developer Certification, freeCodeCamp (300h) December 2025"
+  - "Getting Started with OpenTofu (LFEL1009), Linux Foundation December 2025"
+  - "Recon Certificate of Completion, PentesterLab November 2025"
+  - "OSINT, Cybrary October 2025"
+  - "Programming 100: Fundamentals, TCM Security October 2025"
+  - "Cybersecurity Essentials (LFC108), Linux Foundation October 2025"
+  - "Introduction to Cybersecurity, Cisco Networking Academy October 2025"
+  - "Linux 100: Fundamentals, TCM Security September 2025"
+  - "Responsive Web Design Developer Certification, freeCodeCamp (300h) April 2025"
+
 baseurl: ""
 url: "https://becem69.github.io"
 

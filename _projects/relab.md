@@ -2,6 +2,7 @@
 title: "RELab"
 tagline: "Modular, Dockerized static-analysis pipeline for binary samples"
 year: "2026"
+category: "engineering"
 stack: [Go, Rust, "C++", "C#", Python, Ruby, gRPC, Docker]
 repo: "https://github.com/becem69/Reverse-Engineering-Lab"
 featured: true

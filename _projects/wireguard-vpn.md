@@ -2,6 +2,7 @@
 title: "WireGuard VPN Infrastructure"
 tagline: "Stealth UDP/53 tunneling for restrictive networks"
 year: "2026"
+category: "infrastructure"
 stack: [WireGuard, iptables, systemd, Ubuntu]
 repo: "https://github.com/becem69/VPN-server-config"
 featured: false

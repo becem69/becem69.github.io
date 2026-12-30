@@ -2,6 +2,7 @@
 title: "Don't Panic"
 tagline: "Stripped ELF hiding an RC4 routine with an obfuscated key"
 year: "2026"
+category: "reverse"
 stack: [objdump, Python, RC4, XOR, ELF]
 repo: "https://github.com/becem69/don-t-panic-writeup"
 featured: false

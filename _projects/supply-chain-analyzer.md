@@ -2,6 +2,7 @@
 title: "Supply Chain Security Analyzer"
 tagline: "Polyglot microservice SCA platform Go, Rust & C++ over gRPC"
 year: "2026"
+category: "engineering"
 stack: [Go, Rust, "C++", gRPC, "Protocol Buffers", Docker, Kubernetes]
 repo: "https://github.com/becem69/Supply-Chain-Security-Analyzer"
 featured: true

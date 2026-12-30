@@ -2,6 +2,7 @@
 title: "SOC Home Lab with Wazuh"
 tagline: "Dockerized detection & response pipeline on low-end hardware"
 year: "2026"
+category: "infrastructure"
 stack: [Wazuh, Suricata, Docker, nftables, "OWASP Juice Shop", VirusTotal]
 repo: "https://github.com/becem69/soc-homelab-wazuh"
 featured: true

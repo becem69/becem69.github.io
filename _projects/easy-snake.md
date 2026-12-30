@@ -2,6 +2,7 @@
 title: "Easy Snake"
 tagline: "PyInstaller unpacking and Python 3.13 bytecode analysis"
 year: "2026"
+category: "reverse"
 stack: [Python, PyInstaller, pyinstxtractor, dis, marshal]
 repo: "https://github.com/becem69/easy-snake-writeup"
 featured: false

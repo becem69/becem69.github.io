@@ -2,6 +2,7 @@
 title: "CyberSpark CTF RE Track"
 tagline: "6 reverse-engineering challenges, author & designer"
 year: "2026"
+category: "reverse"
 stack: [C, Java, PyInstaller, Z3, JavaScript]
 repo: "https://github.com/becem69/CyberSpark-reverse-engineering-challenges"
 featured: false

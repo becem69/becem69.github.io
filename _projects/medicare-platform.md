@@ -2,6 +2,7 @@
 title: "MediCare Health Platform"
 tagline: "Secure healthcare report distribution for Tunisia's medical sector"
 year: "2026"
+category: "engineering"
 stack: ["Flask 3.0", MariaDB, bcrypt, "MFA/OTP", RBAC]
 repo: "https://github.com/becem69/MediCare-Health-Platform-project"
 live: "https://bacem69.alwaysdata.net"

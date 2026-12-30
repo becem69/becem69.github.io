@@ -2,6 +2,7 @@
 title: "PORTVIGIL"
 tagline: "Advanced multi-threaded port scanner"
 year: "2025"
+category: "engineering"
 stack: [Python, ThreadPoolExecutor, argparse]
 repo: "https://github.com/becem69/PORTVIGIL"
 featured: true
@@ -15,8 +16,8 @@ High-performance, CLI-based network port scanner built in Python for penetration
 
 ## Highlights
 
-- Concurrent scanning via `ThreadPoolExecutor` — scan rates over **1,000 ports/second**
+- Concurrent scanning via `ThreadPoolExecutor`, scan rates over **1,000 ports/second**
 - Intelligent service detection (SSH, HTTP, RDP, MySQL) with security recommendations
-- Flexible port input: ranges, lists, presets — plus JSON export for reporting
+- Flexible port input: ranges, lists, presets, plus JSON export for reporting
 - Robust error handling, DNS resolution, and a user-friendly `argparse` CLI
 - 50+ GitHub stars, contributions from 5 community developers
