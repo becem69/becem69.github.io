@@ -160,7 +160,7 @@ layout: default
       </div>
       <div class="lab-card" data-reveal>
         <h3>Malware Analysis</h3>
-        <p>8 challenges solved across TryHackMe, HackTheBox, and LetsDefend, static/dynamic analysis, obfuscation defeat, RAT behavioral analysis and SOC-style incident triage.</p>
+        <p>20+ challenges solved across multiple platforms, static/dynamic analysis, obfuscation defeat, RAT behavioral analysis and SOC-style incident triage.</p>
       </div>
       <div class="lab-card" data-reveal>
         <h3>CTF Write-ups</h3>
