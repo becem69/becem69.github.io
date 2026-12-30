@@ -7,7 +7,7 @@
   <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
   <meta name="author" content="{{ site.title }}">
-  <meta name="theme-color" content="#080611">
+  <meta name="theme-color" content="#070412">
   <meta property="og:type" content="{% if page.title %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}">
   <meta property="og:description" content="{{ site.description }}">
@@ -15,24 +15,27 @@
   <link rel="icon" type="image/jpg" href="{{ '/assets/debb.jpg' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
   <div class="ambient" aria-hidden="true">
-    <div class="aurora aurora-1"></div>
-    <div class="aurora aurora-2"></div>
-    <div class="aurora aurora-3"></div>
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+    <div class="ambient-rings"></div>
     <div class="ambient-grid"></div>
+    <div class="ambient-sweep"></div>
     <canvas class="ambient-particles" id="ambient-particles"></canvas>
     <div class="cursor-glow" id="cursor-glow"></div>
   </div>
+  <div class="grain" aria-hidden="true"></div>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <nav class="nav" id="site-nav">
     <div class="container nav-inner">
       <a href="{{ '/' | relative_url }}" class="nav-brand">
-        <img src="{{ '/assets/debb.jpg' | relative_url }}" alt="" class="nav-icon" width="28" height="28">
+        <span class="nav-icon-wrap"><img src="{{ '/assets/debb.jpg' | relative_url }}" alt="" class="nav-icon" width="28" height="28"></span>
         <span class="prompt">becem69@becemNoCap</span><span class="cursor">:~$</span>
       </a>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">

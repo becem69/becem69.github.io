@@ -29,7 +29,7 @@
       });
     }
 
-    /* ---------- scroll progress, nav state, timeline fill ---------- */
+    /* ---------- scroll progress, nav state, timeline conduit ---------- */
     var nav = document.getElementById('site-nav');
     var progress = document.getElementById('scroll-progress');
     var timeline = document.getElementById('timeline');
@@ -46,13 +46,14 @@
         if (nav) nav.classList.toggle('is-scrolled', y > 24);
         if (timeline && timelineFill && !reduceMotion) {
           var rect = timeline.getBoundingClientRect();
-          var passed = Math.max(0, Math.min(rect.height, window.innerHeight * 0.6 - rect.top));
+          var passed = Math.max(0, Math.min(rect.height, window.innerHeight * 0.62 - rect.top));
           timelineFill.style.height = (rect.height > 0 ? (passed / rect.height) * 100 : 0) + '%';
         }
         ticking = false;
       });
     }
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
     onScroll();
 
     /* ---------- active section tracking ---------- */
@@ -71,7 +72,7 @@
       sections.forEach(function (s) { sectionObserver.observe(s); });
     }
 
-    /* ---------- terminal-style typewriter role rotation ---------- */
+    /* ---------- typewriter role rotation ---------- */
     var target = document.querySelector('.type-target');
     if (target && !reduceMotion) {
       var roles = ['Cybersecurity Developer', 'Reverse Engineer', 'Secure Software Builder', 'CTF Player'];
@@ -81,33 +82,37 @@
         if (!deleting) {
           char++;
           target.textContent = word.slice(0, char);
-          if (char === word.length) { deleting = true; setTimeout(tick, 1600); return; }
+          if (char === word.length) { deleting = true; setTimeout(tick, 1700); return; }
         } else {
           char--;
           target.textContent = word.slice(0, char);
           if (char === 0) { deleting = false; idx = (idx + 1) % roles.length; }
         }
-        setTimeout(tick, deleting ? 35 : 65);
+        setTimeout(tick, deleting ? 34 : 62);
       }
       setTimeout(tick, 700);
     }
 
-    /* ---------- scroll reveal with gentle stagger ---------- */
+    /* ---------- scroll reveal with stagger ---------- */
     var revealItems = document.querySelectorAll('[data-reveal]');
+    var showItem = function (el) {
+      el.classList.add('is-visible');
+      if (el.classList.contains('tl-item')) el.classList.add('is-visible');
+    };
     if (reduceMotion || !('IntersectionObserver' in window)) {
-      revealItems.forEach(function (el) { el.classList.add('is-visible'); });
+      revealItems.forEach(showItem);
     } else {
       revealItems.forEach(function (el) {
         var parent = el.parentElement;
         if (parent && (parent.classList.contains('project-grid') || parent.classList.contains('lab-grid'))) {
           var siblings = Array.prototype.slice.call(parent.children).filter(function (c) { return c.hasAttribute('data-reveal'); });
-          el.style.setProperty('--reveal-delay', (siblings.indexOf(el) % 3 * 60) + 'ms');
+          el.style.setProperty('--reveal-delay', (siblings.indexOf(el) % 3 * 65) + 'ms');
         }
       });
       var revealObserver = new IntersectionObserver(function (entries, obs) {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
+            showItem(entry.target);
             obs.unobserve(entry.target);
           }
         });
@@ -115,7 +120,7 @@
       revealItems.forEach(function (el) { revealObserver.observe(el); });
     }
 
-    /* ---------- animated stat counters ---------- */
+    /* ---------- telemetry stat counters ---------- */
     var counters = document.querySelectorAll('[data-count]');
     if (counters.length) {
       var runCounter = function (el) {
@@ -123,7 +128,7 @@
         var suffix = el.getAttribute('data-suffix') || '';
         if (reduceMotion || isNaN(goal)) { el.textContent = goal + suffix; return; }
         var start = performance.now();
-        var duration = 1200;
+        var duration = 1300;
         function frame(now) {
           var t = Math.min(1, (now - start) / duration);
           el.textContent = Math.round(goal * (1 - Math.pow(1 - t, 3))) + suffix;
@@ -173,7 +178,7 @@
       document.addEventListener('pointerleave', function () { glow.classList.remove('active'); });
     }
 
-    /* ---------- subtle particle constellation ---------- */
+    /* ---------- starfield constellation ---------- */
     var canvas = document.getElementById('ambient-particles');
     if (canvas && !reduceMotion) {
       var ctx = canvas.getContext('2d');
@@ -185,13 +190,14 @@
           canvas.width = Math.round(W * dpr);
           canvas.height = Math.round(H * dpr);
           ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-          var count = Math.max(14, Math.min(36, Math.round((W * H) / 40000)));
+          var count = Math.max(16, Math.min(40, Math.round((W * H) / 38000)));
           dots = [];
           for (var i = 0; i < count; i++) {
             dots.push({
               x: Math.random() * W, y: Math.random() * H,
-              vx: (Math.random() - 0.5) * 0.18, vy: (Math.random() - 0.5) * 0.18,
-              r: Math.random() * 1.1 + 0.5
+              vx: (Math.random() - 0.5) * 0.16, vy: (Math.random() - 0.5) * 0.16,
+              r: Math.random() * 1.15 + 0.45,
+              twinkle: Math.random() * Math.PI * 2
             });
           }
         };
@@ -203,19 +209,21 @@
             a.x += a.vx; a.y += a.vy;
             if (a.x < 0 || a.x > W) a.vx *= -1;
             if (a.y < 0 || a.y > H) a.vy *= -1;
+            a.twinkle += 0.012;
+            var alpha = 0.28 + 0.24 * (0.5 + 0.5 * Math.sin(a.twinkle));
             ctx.beginPath();
             ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-            ctx.fillStyle = 'rgba(196, 181, 253, 0.42)';
+            ctx.fillStyle = 'rgba(216, 180, 254, ' + alpha.toFixed(3) + ')';
             ctx.fill();
             for (var j = i + 1; j < dots.length; j++) {
               var b = dots[j];
               var dx = a.x - b.x, dy = a.y - b.y;
               var dist = Math.sqrt(dx * dx + dy * dy);
-              if (dist < 110) {
+              if (dist < 115) {
                 ctx.beginPath();
                 ctx.moveTo(a.x, a.y);
                 ctx.lineTo(b.x, b.y);
-                ctx.strokeStyle = 'rgba(167, 139, 250, ' + (0.09 * (1 - dist / 110)).toFixed(3) + ')';
+                ctx.strokeStyle = 'rgba(167, 139, 250, ' + (0.085 * (1 - dist / 115)).toFixed(3) + ')';
                 ctx.lineWidth = 0.6;
                 ctx.stroke();
               }

@@ -29,9 +29,21 @@ layout: default
     </div>
 
     <div class="hero-portrait" aria-hidden="false">
-      <div class="portrait-glow" aria-hidden="true"></div>
-      <div class="portrait-frame">
-        <img src="{{ '/assets/debb.jpg' | relative_url }}" alt="Bacem El Manai" class="portrait-img" width="252" height="251">
+      <div class="portrait-stage">
+        <div class="orbit-scene" aria-hidden="true">
+          <div class="orbit-ring orbit-outer"></div>
+          <div class="orbit-ring orbit-mid"></div>
+          <div class="orbit-arc"></div>
+          <div class="orbit-cross orbit-cross-a"></div>
+          <div class="orbit-cross orbit-cross-b"></div>
+        </div>
+        <div class="portrait-glow" aria-hidden="true"></div>
+        <div class="portrait-frame">
+          <span class="frame-corner fc-tl" aria-hidden="true"></span>
+          <span class="frame-corner fc-br" aria-hidden="true"></span>
+          <img src="{{ '/assets/debb.jpg' | relative_url }}" alt="Bacem El Manai" class="portrait-img" width="252" height="251">
+          <span class="portrait-scan" aria-hidden="true"></span>
+        </div>
       </div>
     </div>
   </div>
